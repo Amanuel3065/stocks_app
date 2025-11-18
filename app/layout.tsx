@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "NibTrade",
   description: "",
 };
-
+ 
 export default function RootLayout({
   children,
 }: Readonly<{
